@@ -55,6 +55,7 @@ Quantum computing leverages the principles of quantum mechanics to process infor
 - [QuTiP](http://qutip.org/) – Quantum Toolbox in Python, for simulating quantum systems.
 - [PennyLane](https://pennylane.ai/) – Hybrid quantum machine learning and differentiable programming.
 - [Ocean SDK](https://docs.ocean.dwavesys.com/en/stable/) – D-Wave’s SDK for quantum annealing.
+- [QForge](https://github.com/nazeeh111/QForge) - Zero-dependency Python compiler for fixed-point nonlinear reversible quantum add-oracles with OpenQASM 3 export and independent certificates.
 
 ## Simulators
 
